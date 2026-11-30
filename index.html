@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yael Montes | Portafolio de Ingeniería Mecatrónica</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    header, section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 { font-size: 1.9rem; color: var(--accent); margin-bottom: 0.35rem; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; margin-bottom: 1rem; }
+    h2 {
+      font-size: 1.25rem;
+      color: var(--accent);
+      margin-bottom: 0.8rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+    }
+    ul { padding-left: 1.2rem; }
+    li { margin-bottom: 0.55rem; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: #0ea5e922;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-right: 0.4rem;
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>José Yael Montes Monterrosas</h1>
+      <p class="subtitle">Estudiante de Ingeniería Mecatrónica · Puebla, México</p>
+      <p>
+        Hola, soy Yael. Me enfoco en programación en Python, sistemas embebidos, diseño y manufactura asistida por computadora (CAD/CAM) y desarrollo de simulaciones y videojuegos interactivos.
+      </p>
+      <div>
+        <span class="badge">Python</span>
+        <span class="badge">Arduino</span>
+        <span class="badge">Siemens NX CAM</span>
+        <span class="badge">CNC / GRBL</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>¿Qué estudio?</h2>
+      <p>
+        Actualmente curso la carrera de <strong>Ingeniería Mecatrónica</strong> en la <strong>Universidad Madero (UMAD)</strong>, con formación en electrónica, neumática, cálculo, estática, diseño/manufactura asistida por computadora y control estadístico de calidad.
+      </p>
+    </section>
+
+    <section>
+      <h2>Proyectos destacados</h2>
+      <ul>
+        <li>
+          <strong>Soldado Estelar (Raycasting en Pygame):</strong> Videojuego shooter en primera persona desarrollado en Python con 10 planetas, minimapa, rescate de rehenes y renderizado con Z-buffer.
+          <a href="https://github.com/YaelMontes/soldado-estelar-raycasting" target="_blank">Ver código en GitHub</a>
+        </li>
+        <li>
+          <strong>Robot seguidor de luz (Arduino Nano):</strong> Vehículo autónomo controlado con sensores LDR y motores.
+        </li>
+        <li>
+          <strong>Manufactura y CAD/CAM:</strong> Modelado y trayectorias de fresado en Siemens NX y grabado láser en CNC GRBL.
+        </li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
